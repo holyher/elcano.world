@@ -210,14 +210,14 @@ footer p{margin:0 0 9px}
 .tl li.live .d{display:inline!important;color:var(--gold);opacity:1;font-variant-numeric:tabular-nums}
 @media(max-width:560px){.tl li.live .d{display:none!important}.tl li.live.playing .d{display:inline!important}.tl .t{font-size:22px}}
 .step .mo2 cite{display:block;font-style:normal;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-top:10px;opacity:.85}
-.mb{display:none;width:44px;height:44px;flex:0 0 44px;border:1.5px solid var(--rule);border-radius:3px;background:transparent;color:var(--gold);cursor:pointer;padding:0;place-items:center}
-.mb svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.mb{display:none;height:44px;border:1.5px solid var(--gold);border-radius:3px;background:var(--gold);color:#1a1206;cursor:pointer;padding:0 14px;align-items:center;gap:9px;font:600 14px var(--ui)}
+.mb svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 .mb .c,.mb[aria-expanded="true"] .o{display:none}.mb[aria-expanded="true"] .c{display:inline}
 .mm{position:fixed;top:60px;left:0;right:0;z-index:39;background:#0B1B2E;border-bottom:1px solid var(--rule);box-shadow:0 18px 40px rgba(0,0,0,.55);padding:6px 20px 16px;max-height:calc(100vh - 60px);overflow:auto}
 .mm[hidden]{display:none}
 .mm a{display:flex;align-items:center;min-height:56px;font-family:var(--disp);font-size:26px;text-decoration:none;border-bottom:1px solid rgba(240,185,74,.18)}
 .mm a.g{color:var(--gold);border-bottom:0}
-@media(max-width:760px){.mb{display:grid}.nav{gap:10px}}
+@media(max-width:760px){.mb{display:inline-flex}.nav{gap:10px}.nav>a.btn{display:none}}
 @media(min-width:761px){.mm{display:none!important}}
 @media(max-width:430px){.nav{padding:0 12px;gap:8px}.nav .brand{font-size:20px;letter-spacing:.16em}.nav .btn{padding:0 12px;font-size:13px}}
 @media(max-width:900px){.nav{background:#0B1B2E;border-bottom-color:var(--rule)}.hero{padding-top:60px}}
@@ -228,7 +228,7 @@ footer p{margin:0 0 9px}
   <a class="brand" href="#top" aria-label="ELCANO.rocks, back to the top">ELCANO<span>.rocks</span></a><span class="sp"></span>
   <a class="l" href="#story">The story</a><a class="l" href="#voyage">The voyage</a><a class="l" href="#music">The music</a><a class="l" href="#makers">The makers</a>
   <a class="btn" href="#join">Stay informed</a>
-  <button class="mb" id="mb" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="mm"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M3 6.500h18M3 12h18M3 17.500h18"/><path class="c" d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button class="mb" id="mb" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="mm"><span>Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M3 6.500h18M3 12h18M3 17.500h18"/><path class="c" d="M5 5l14 14M19 5L5 19"/></svg></button>
 </nav>
 <div class="mm" id="mm" hidden>
   <a href="#story">The story</a><a href="#voyage">The voyage</a><a href="#music">The music</a><a href="#makers">The makers</a><a href="#join" class="g">Stay informed</a>
