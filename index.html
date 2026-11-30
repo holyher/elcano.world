@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1B2E">
 <title>ELCANO · The Progressive Rock Opera · Five ships sailed. One came home.</title>
 <meta name="description" content="ELCANO is a symphonic progressive rock opera of the first voyage around the world. Five ships sailed. One came home.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -215,12 +216,14 @@ footer p{margin:0 0 9px}
 .mb .c,.mb[aria-expanded="true"] .o{display:none}.mb[aria-expanded="true"] .c{display:inline}
 .mm{position:fixed;top:60px;left:0;right:0;z-index:39;background:#0B1B2E;border-bottom:1px solid var(--rule);box-shadow:0 18px 40px rgba(0,0,0,.55);padding:6px 20px 16px;max-height:calc(100vh - 60px);overflow:auto}
 .mm[hidden]{display:none}
-.mm a{display:flex;align-items:center;min-height:56px;font-family:var(--disp);font-size:26px;text-decoration:none;border-bottom:1px solid rgba(240,185,74,.18)}
+.mm a{display:flex;align-items:center;min-height:52px;font-family:var(--disp);font-size:25px;text-decoration:none;border-bottom:1px solid rgba(240,185,74,.18)}
 .mm a.g{color:var(--gold);border-bottom:0}
 @media(max-width:760px){.mb{display:inline-flex}.nav{gap:10px}.nav>a.btn{display:none}}
 @media(min-width:761px){.mm{display:none!important}}
 @media(max-width:430px){.nav{padding:0 12px;gap:8px}.nav .brand{font-size:20px;letter-spacing:.16em}.nav .btn{padding:0 12px;font-size:13px}}
 @media(max-width:900px){.nav{background:#0B1B2E;border-bottom-color:var(--rule)}.hero{padding-top:60px}}
+.nav::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:600px;background:#0B1B2E;pointer-events:none}
+html{background:#0B1B2E}
 </style>
 </head>
 <body>
@@ -231,7 +234,7 @@ footer p{margin:0 0 9px}
   <button class="mb" id="mb" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="mm"><span>Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M3 6.500h18M3 12h18M3 17.500h18"/><path class="c" d="M5 5l14 14M19 5L5 19"/></svg></button>
 </nav>
 <div class="mm" id="mm" hidden>
-  <a href="#story">The story</a><a href="#voyage">The voyage</a><a href="#music">The music</a><a href="#makers">The makers</a><a href="#join" class="g">Stay informed</a>
+  <a href="#story">The story</a><a href="#men">Three men</a><a href="#king">You are the King</a><a href="#voyage">The voyage</a><a href="#music">The music</a><a href="#after">What it changed</a><a href="#makers">The makers</a><a href="#join" class="g">Stay informed</a>
 </div>
 
 <section class="hero" id="top">
