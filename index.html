@@ -58,7 +58,7 @@ section{position:relative}
 /* count */
 .count{background:var(--deep);text-align:center}
 .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:54px 0 0}
-.num b{display:block;font-family:var(--disp);font-size:clamp(52px,9vw,128px);line-height:1;color:var(--gold);font-weight:600;font-variant-numeric:tabular-nums}
+.num b{display:block;font-family:var(--disp);font-size:clamp(52px,9vw,128px);line-height:1;color:var(--gold);font-weight:600;font-variant-numeric:lining-nums tabular-nums}
 .num b i{font-style:normal;opacity:.45;font-size:.55em;margin:0 .12em}
 .num>span{font-size:12px;letter-spacing:.24em;text-transform:uppercase;display:block;margin-top:10px}
 .count .lead{margin:22px auto 0}
@@ -99,7 +99,8 @@ section{position:relative}
 .pro{max-width:680px;margin:54px auto 0;border:1px solid var(--rule);border-radius:6px;padding:26px;background:rgba(11,27,46,.6)}
 .pro h3{font-size:30px;margin:8px 0 10px}
 .pro p{font-size:15.5px;line-height:1.6;margin:0 0 16px}
-.pro .addr{font-family:var(--disp);font-size:26px;color:var(--gold);display:inline-flex;align-items:center;min-height:44px}
+.btn.mail{font-family:var(--disp);font-size:clamp(24px,3.4vw,34px);font-weight:600;min-height:64px;padding:0 clamp(20px,4vw,40px);letter-spacing:.01em}
+footer a{color:var(--cream);display:inline-block;padding:14px 0}
 /* footer */
 footer{background:#081524;padding:54px 0 60px;font-size:12.5px;line-height:1.65;color:#b9c6d4}
 .fgrid{display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px;align-items:start}
@@ -208,7 +209,7 @@ footer p{margin:0 0 9px}
 .tl button.pl .i2,.tl button.pl.on .i1{display:none}.tl button.pl.on .i2{display:block}
 .tl button.pl .ring{position:absolute;inset:-4px;width:52px;height:52px;transform:rotate(-90deg)}
 .tl button.pl .ring circle{fill:none;stroke:#FFF4E6;stroke-width:2.5;stroke-dasharray:1 1;stroke-dashoffset:1}
-.tl li.live .d{display:inline!important;color:var(--gold);opacity:1;font-variant-numeric:tabular-nums}
+.tl li.live .d{display:inline!important;color:var(--gold);opacity:1;font-variant-numeric:lining-nums tabular-nums}
 @media(max-width:560px){.tl li.live .d{display:none!important}.tl li.live.playing .d{display:inline!important}.tl .t{font-size:22px}}
 .step .mo2 cite{display:block;font-style:normal;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-top:10px;opacity:.85}
 .mb{display:none;height:44px;border:1.5px solid var(--gold);border-radius:3px;background:var(--gold);color:#1a1206;cursor:pointer;padding:0 14px;align-items:center;gap:9px;font:600 14px var(--ui)}
@@ -224,6 +225,7 @@ footer p{margin:0 0 9px}
 @media(max-width:900px){.nav{background:#0B1B2E;border-bottom-color:var(--rule)}.hero{padding-top:60px}}
 .nav::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:600px;background:#0B1B2E;pointer-events:none}
 html{background:#0B1B2E}
+body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
 </style>
 </head>
 <body>
@@ -313,8 +315,8 @@ html{background:#0B1B2E}
     <div class="eye rv">The music</div>
     <h2 class="rv" style="margin-top:10px">Eighteen tracks. Eighty-nine minutes. Finished.</h2>
     <p class="lead rv" style="margin-top:20px">Symphonic progressive rock: orchestra, electric and acoustic instruments, theatrical voices.</p>
-    <p class="credit rv">Music by XENON &amp; Carlos Santaella · featuring I_AM_MANA.<br>Lyrics by Carlos Santaella; “Beyond the Voyage” by Eduardo Santaella. Sung in English.</p>
-    <p class="rv" style="margin:26px 0 0"><a class="btn" href="#join">Hear it first</a></p>
+    <p class="credit rv">Music and arrangements by Carlos Santaella · Inspired by the music of XENON · Featuring I_AM_MANA.<br>Lyrics by Carlos Santaella; “Beyond the Voyage” by Eduardo Santaella. Sung in English.</p>
+    <p class="rv" style="margin:26px 0 0"><a class="btn" href="#join">Request more information</a></p>
   </div>
   <ol class="tl rv" aria-label="Seven of the eighteen tracks. Each has a 20-second preview.">
     <li class="live"><button class="pl" type="button" data-k="overture" data-t="Overture" aria-label="Play the 20-second preview of Overture"><svg class="ring" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24.5" pathLength="1"/></svg><svg class="i1" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3.500v13l11-6.500z"/></svg><svg class="i2" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 4h3.600v12H5zM11.400 4H15v12h-3.600z"/></svg></button><span class="t">Overture</span><span class="d">Play 20 seconds</span></li>
@@ -369,10 +371,9 @@ html{background:#0B1B2E}
 <section class="join pad" id="join"><div class="wrap">
   <div class="eye rv">Stay informed</div>
   <h2 class="rv" style="margin-top:10px">Be aboard when she sails.</h2>
-  <p class="lead rv" style="margin:18px auto 0">Leave your email. We will write when the first music can be heard, and not before.</p>
-  <form class="form rv" id="f"><input type="email" id="em" required placeholder="Your email" aria-label="Your email" autocomplete="email"><button class="btn" type="submit">Keep me informed</button></form>
-  <div class="msg" id="msg" role="status"></div>
-  <div class="pro rv"><div class="eye">Producers · agents · venues · partners</div><h3>The work is made. Now it needs a stage.</h3><p>The complete recording, the book of the play and a production dossier are available on request.</p><a class="addr" href="mailto:info@holyher.com">info@holyher.com</a></div>
+  <p class="lead rv" style="margin:18px auto 0">To request more information about ELCANO, write to us.</p>
+  <p class="rv" style="margin:30px 0 0"><a class="btn mail" href="mailto:info@holyher.com?subject=ELCANO%3A%20more%20information">info@holyher.com</a></p>
+  <div class="pro rv"><div class="eye">Producers · agents · venues · partners</div><h3>The work is made. Now it needs a stage.</h3><p style="margin:0">The complete recording, the book of the play and a production dossier are available on request, at the same address.</p></div>
 </div></section>
 
 <footer><div class="wrap"><div class="fgrid">
@@ -381,11 +382,14 @@ html{background:#0B1B2E}
     <div class="site">elcano.rocks</div>
     <p><b>© 2026 Holyher Productions LLC. All rights reserved.</b></p>
     <p>ELCANO is a production of Holyher Productions LLC.</p>
-    <p>The music and lyrics are by Carlos Santaella, with the lyrics for “Beyond the Voyage” by Eduardo Santaella. Selected compositions draw upon the musical heritage of XENON, whose original music was composed and arranged in the late 1970s and is used with the permission of its members. The contributions of XENON and its members are acknowledged in the respective musical credits.</p>
+    <p>Music and arrangements by Carlos Santaella. Inspired by the music of XENON. Featuring I_AM_MANA.</p>
+    <p>Lyrics by Carlos Santaella. Lyrics for “Beyond the Voyage” by Eduardo Santaella.</p>
+    <p>The music of XENON was composed and arranged by its members in the late 1970s. Seven songs of ELCANO are inspired by it, with the permission of XENON’s members.</p>
     <p>All rights in the musical compositions, lyrics, sound recordings, vocal performances and other artistic contributions remain with their respective rights holders.</p>
     <p>The literary works, publications, ELCANO™ logo and title design, maps, infographics, artwork and other original production materials are protected under applicable intellectual property laws. All rights owned by Holyher Productions LLC are expressly reserved.</p>
     <p>No part of this work may be reproduced, stored, distributed, publicly performed or adapted without the prior written permission of the respective rights holder, except as permitted by law.</p>
     <p>Historical sources and third-party materials are credited where applicable and remain subject to their respective rights.</p>
+    <p>For further information and contact: <a href="mailto:info@holyher.com">info@holyher.com</a> · elcano.rocks</p>
   </div>
 </div></div></footer>
 
@@ -480,8 +484,6 @@ $$(".tl button.pl").forEach(function(bt){bt.addEventListener("click",function(){
   if(now===bt){halt();return}halt();var k=bt.dataset.k,a=AUS[k];
   if(!a){var b=atob(AUD[k]),n=b.length,u=new Uint8Array(n);for(var i=0;i<n;i++)u[i]=b.charCodeAt(i);a=AUS[k]=new Audio(URL.createObjectURL(new Blob([u],{type:"audio/mpeg"})));a.addEventListener("ended",function(){if(now===bt)halt()})}
   now=bt;ui(bt,true);var p=a.play();requestAnimationFrame(tick);if(p&&p.catch)p.catch(function(){if(now===bt){ui(bt,false);now=null}bt.parentNode.querySelector(".d").textContent="Could not play here"})})});
-/* form (not connected in this preview) */
-$("#f").addEventListener("submit",function(e){e.preventDefault();$("#msg").textContent="Preview only: sign-up is not connected yet. Nothing was sent."});
 })();
 </script>
 </body>
